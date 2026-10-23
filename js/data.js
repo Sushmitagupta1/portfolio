@@ -14,7 +14,7 @@ const PORTFOLIO_DATA = {
   },
   stats: [
     { label: "Years Experience", value: "1+" },
-    { label: "Projects Built", value: "15" },
+    { label: "Projects Built", value: "17" },
     { label: "Technologies", value: "35+" }
   ],
   about: [
@@ -83,6 +83,19 @@ const PORTFOLIO_DATA = {
   ],
   featuredProjects: [
     {
+      name: "Nyayadoot — AI Gujarati Legal Translation & Verification Platform",
+      tech: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Ollama", "PDF/DOCX", "Vitest"],
+      description: "Legal translation pipeline for court orders, judgments and notices that treats translation as something to be checked, not merely generated — 1:1 segment alignment, datum preservation (amounts, dates, section references, party names), legal terminology control, deterministic checks plus a semantic judge pass, and a fidelity report before human certification. Runs fully on-premise with Ollama.",
+      github: "https://github.com/Sushmitagupta1/Ai-verified-legal-translator"
+    },
+    {
+      name: "Global Healthspace Studio — Healthcare Architecture Website",
+      tech: ["HTML5", "CSS3", "Vanilla JavaScript", "SEO", "Responsive Design"],
+      description: "Multi-page marketing website for a healthcare architecture, planning and engineering coordination practice — services, approach, team and projects pages with shared design system, scroll-reveal motion, structured SEO metadata, social cards and deployment configs. Hand-built with no framework or build step.",
+      github: "https://github.com/Sushmitagupta1/global-healthspace-website-",
+      live: "https://globalhealthspaces.com/"
+    },
+    {
       name: "AI Engineering OS — Autonomous AI Software-Engineering Agent",
       tech: ["Python 3.11+", "MCP", "tree-sitter", "SQLite", "Docker", "pytest", "opencode CLI"],
       description: "Autonomous AI software-engineering agent built as 3 MCP servers (freeworker, repoindex, toolbox) that plans, codes, debugs, tests, self-reviews and learns — with a tiered cost policy (free Zen models for bulk work, LLM judgment for architecture/security), sandboxed test-fix loop, review-before-apply with rollback, durable memory and an eval suite with metrics.",
@@ -133,6 +146,19 @@ const PORTFOLIO_DATA = {
     }
   ],
   projects: [
+    {
+      name: "Nyayadoot — AI Gujarati Legal Translation & Verification Platform",
+      tech: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Ollama", "PDF/DOCX", "Vitest"],
+      description: "Gujarati-to-English legal translation platform with verified 1:1 segment alignment, datum preservation, glossary-driven terminology control, deterministic checks, a semantic judge pass and an exportable fidelity report — fully local via Ollama.",
+      github: "https://github.com/Sushmitagupta1/Ai-verified-legal-translator"
+    },
+    {
+      name: "Global Healthspace Studio — Healthcare Architecture Website",
+      tech: ["HTML5", "CSS3", "Vanilla JavaScript", "SEO", "Responsive Design"],
+      description: "Multi-page marketing website for a healthcare architecture and planning practice with services, approach, team and projects pages, shared design system, scroll-reveal motion and full SEO metadata.",
+      github: "https://github.com/Sushmitagupta1/global-healthspace-website-",
+      live: "https://globalhealthspaces.com/"
+    },
     {
       name: "AI Engineering OS — Autonomous AI Software-Engineering Agent",
       tech: ["Python 3.11+", "MCP", "tree-sitter", "SQLite", "Docker", "pytest", "opencode CLI"],
