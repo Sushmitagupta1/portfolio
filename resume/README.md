@@ -13,10 +13,15 @@ Edit the HTML, then rebuild the PDF from the repo root:
 
 ```powershell
 powershell -File resume/build.ps1
+python resume/build_docx.py
 ```
 
-The build uses headless Chrome (or Edge). After rebuilding, bump the `?v=`
-value for `Resume.pdf` in `js/main.js` and for the CSS/JS assets in
-`index.html` so returning visitors get the new files instead of cached copies.
+`build.ps1` uses headless Chrome (or Edge) to produce `Resume.pdf`.
+`build_docx.py` produces `Resume.docx` from the same HTML with python-docx, so
+the PDF and Word versions stay in sync.
+
+After rebuilding, bump the `?v=` value for `Resume.pdf` in `js/main.js` and for
+the CSS/JS assets in `index.html` so returning visitors get the new files
+instead of cached copies.
 
 Current output: 4 pages, 18 projects.
