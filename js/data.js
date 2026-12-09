@@ -14,7 +14,7 @@ const PORTFOLIO_DATA = {
   },
   stats: [
     { label: "Years Experience", value: "1+" },
-    { label: "Projects Built", value: "17" },
+    { label: "Projects Built", value: "18" },
     { label: "Technologies", value: "35+" }
   ],
   about: [
@@ -83,6 +83,12 @@ const PORTFOLIO_DATA = {
   ],
   featuredProjects: [
     {
+      name: "Eye Site — AI Construction Site Monitoring",
+      tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Framer Motion", "Python", "FFmpeg", "SQLite", "Claude Vision"],
+      description: "Multi-camera AI construction-site monitoring dashboard with a real capture → analyse → store → present pipeline — simulated or RTSP feeds ingested via Python/FFmpeg, Claude Vision reporting on worker activity and safety hazards, cross-camera activity feed, day-by-day clip browser and an animated Plan vs Actual Gantt schedule. Runs fully local with a mock-analysis fallback.",
+      github: "https://github.com/Sushmitagupta1/Eye-Site-AI-Construction-Site-Monitoring"
+    },
+    {
       name: "Nyayadoot — AI Gujarati Legal Translation & Verification Platform",
       tech: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Ollama", "PDF/DOCX", "Vitest"],
       description: "Legal translation pipeline for court orders, judgments and notices that treats translation as something to be checked, not merely generated — 1:1 segment alignment, datum preservation (amounts, dates, section references, party names), legal terminology control, deterministic checks plus a semantic judge pass, and a fidelity report before human certification. Runs fully on-premise with Ollama.",
@@ -146,6 +152,12 @@ const PORTFOLIO_DATA = {
     }
   ],
   projects: [
+    {
+      name: "Eye Site — AI Construction Site Monitoring",
+      tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Framer Motion", "Python", "FFmpeg", "SQLite", "Claude Vision"],
+      description: "AI construction-site monitoring dashboard with multi-camera clip ingestion, Claude Vision activity and safety-hazard reports, a cross-camera analysis feed and a Plan vs Actual Gantt schedule — fully local with mock-analysis fallback.",
+      github: "https://github.com/Sushmitagupta1/Eye-Site-AI-Construction-Site-Monitoring"
+    },
     {
       name: "Nyayadoot — AI Gujarati Legal Translation & Verification Platform",
       tech: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Ollama", "PDF/DOCX", "Vitest"],
