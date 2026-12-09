@@ -20,7 +20,7 @@ const PORTFOLIO_DATA = {
   about: [
     "AI Engineer and Full Stack Developer with hands-on experience in AI-powered business automation, ERP/HRMS solutions, payroll systems, inventory management, and full-stack web development.",
     "Skilled in Python, Django, ERPNext, Frappe Framework, REST APIs, Docker, databases, and modern web technologies. Experienced in developing scalable business applications, intelligent automation solutions, and enterprise systems.",
-    "Working with Autodesk Revit and AutoCAD, I build AI-assisted workflows for architectural planning, drafting and BIM processes — creating Python scripts and Dynamo workflows that automate repetitive design and documentation tasks and integrate Claude AI into architecture workflows."
+    "Working with Autodesk Revit and AutoCAD, I build AI-assisted workflows for architectural planning, drafting and BIM processes — creating Python scripts and Dynamo workflows that automate design and documentation tasks and integrate Claude AI into architecture workflows. I also build AI products end to end, including Eye Site for construction-site monitoring, the Global Healthspace Studio website and AI Engineering OS, an autonomous software-engineering agent."
   ],
   skills: [
     { category: "Programming Languages", items: ["Python", "Java", "JavaScript", "TypeScript", "SQL"] },
@@ -28,9 +28,9 @@ const PORTFOLIO_DATA = {
     { category: "Backend", items: ["Django", "Django REST Framework", "ERPNext", "Frappe Framework", "Node.js", "REST APIs"] },
     { category: "Databases", items: ["PostgreSQL", "MariaDB", "MongoDB", "MySQL", "SQLite"] },
     { category: "Data Science & AI", items: ["Pandas", "NumPy", "OpenCV", "Scikit-Learn", "Matplotlib", "Seaborn", "Gemini API", "OpenAI Whisper", "Claude AI", "Claude Vision", "Ollama", "GPT-6 Astra"] },
-    { category: "BIM & Design Automation", items: ["Autodesk Revit", "AutoCAD", "Dynamo", "Python Scripting", "Building Information Modeling (BIM)", "Architectural Documentation Workflows"] },
+    { category: "BIM & Design Automation", items: ["Autodesk Revit", "AutoCAD", "Dynamo", "Python Scripting", "Building Information Modeling (BIM)", "Architectural Documentation Workflows", "Revitpy", "Blender"] },
     { category: "Reporting & Automation", items: ["OpenPyXL", "ReportLab", "Excel Automation", "PDF Generation", "QR & Barcode Generation"] },
-    { category: "Tools & Platforms", items: ["Git", "GitHub", "Docker", "VS Code", "Power BI", "Axios", "TanStack React Query", "Google Apps Script"] },
+    { category: "Tools & Platforms", items: ["Git", "GitHub", "Docker", "VS Code", "Power BI", "Google Apps Script"] },
     { category: "Core Concepts", items: ["Data Structures", "OOP", "DBMS", "Computer Networks", "Business Process Automation"] }
   ],
   experience: [
@@ -40,14 +40,14 @@ const PORTFOLIO_DATA = {
       period: "September 2026 - Present",
       location: "Ahmedabad",
       points: [
-        "Develop AI-driven solutions for architectural design and building documentation workflows.",
-        "Work with Autodesk Revit and AutoCAD for architectural drawings, modeling, and documentation.",
-        "Create Python scripts and Dynamo workflows to automate repetitive architectural and BIM tasks.",
-        "Integrate Claude AI with Revit and other design workflows to assist with automation, design generation, and productivity.",
-        "Develop and optimize AI-assisted workflows for architectural planning, drafting, and BIM processes.",
-        "Combine AI, Python, Dynamo, Revit, and AutoCAD to improve efficiency and reduce manual work in architectural projects."
+        "Develop AI-driven solutions for architectural design, drafting and building documentation workflows.",
+        "Create Python scripts and Dynamo workflows that automate repetitive modeling, documentation and BIM tasks, reducing manual work across projects.",
+        "Integrate Claude AI with Revit and design workflows to support automation, design generation and day-to-day productivity.",
+        "Built Eye Site, a multi-camera AI construction-site monitoring platform (Next.js, TypeScript, Python/FFmpeg, Claude Vision, SQLite) that turns site footage into worker-activity and safety-hazard reports, clip archives and Plan vs Actual progress tracking.",
+        "Designed and shipped the Global Healthspace Studio website (globalhealthspaces.com) — a responsive multi-page site with a shared design system, scroll-reveal motion, SEO/Open Graph metadata, structured data and an accessible enquiry form.",
+        "Built AI Engineering OS, an autonomous AI software-engineering agent (Python, MCP, tree-sitter, Docker, pytest) with worker, code-index and toolbox servers that plans, codes, tests, self-reviews and learns — using sandboxed verification, review-before-apply rollback and tiered model routing to keep costs low."
       ],
-      skillsUsed: ["Revit", "AutoCAD", "Dynamo", "Python Scripting", "Claude AI", "BIM", "Building Documentation", "Automation"]
+      skillsUsed: ["Revit", "AutoCAD", "Dynamo", "Python", "Claude AI", "Next.js", "TypeScript", "SQLite", "MCP", "BIM", "Blender", "GPT 6 Astra"]
     },
     {
       role: "AI Engineer & Software Developer",
