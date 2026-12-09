@@ -271,7 +271,7 @@ def build():
     sec.page_width = Inches(8.5)
     sec.page_height = Inches(11)
     sec.top_margin = Inches(0.62)
-    sec.bottom_margin = Inches(0.58)
+    sec.bottom_margin = Inches(0.5)
     sec.left_margin = Inches(0.64)
     sec.right_margin = Inches(0.64)
 
