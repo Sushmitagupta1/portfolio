@@ -18,20 +18,21 @@ const PORTFOLIO_DATA = {
     { label: "Technologies", value: "35+" }
   ],
   about: [
-    "AI Engineer and Full Stack Developer with hands-on experience in AI-powered business automation, ERP/HRMS solutions, payroll systems, inventory management, and full-stack web development.",
-    "Skilled in Python, Django, ERPNext, Frappe Framework, REST APIs, Docker, databases, and modern web technologies. Experienced in developing scalable business applications, intelligent automation solutions, and enterprise systems.",
+    "AI Engineer and Full Stack Developer with hands-on experience in AI-powered business automation, ERP/HRMS solutions, payroll systems, inventory management, computer vision, and full-stack web development.",
+    "Skilled in Python, Django, Next.js, React, ERPNext, Frappe Framework, REST APIs, Docker, databases, and modern web technologies. Experienced in developing scalable business applications, intelligent automation solutions, and enterprise systems.",
     "Working with Autodesk Revit and AutoCAD, I build AI-assisted workflows for architectural planning, drafting and BIM processes — creating Python scripts and Dynamo workflows that automate design and documentation tasks and integrate Claude AI into architecture workflows. I also build AI products end to end, including Eye Site for construction-site monitoring, the Global Healthspace Studio website and AI Engineering OS, an autonomous software-engineering agent."
   ],
   skills: [
     { category: "Programming Languages", items: ["Python", "Java", "JavaScript", "TypeScript", "SQL"] },
-    { category: "Frontend", items: ["HTML", "CSS", "React.js", "Vite", "Tailwind CSS", "Responsive Web Design"] },
-    { category: "Backend", items: ["Django", "Django REST Framework", "ERPNext", "Frappe Framework", "Node.js", "REST APIs"] },
+    { category: "Frontend", items: ["HTML", "CSS", "React.js", "Next.js", "Vite", "Tailwind CSS", "Responsive Web Design"] },
+    { category: "Backend", items: ["Django", "Django REST Framework", "FastAPI", "ERPNext", "Frappe Framework", "Node.js", "REST APIs"] },
     { category: "Databases", items: ["PostgreSQL", "MariaDB", "MongoDB", "MySQL", "SQLite"] },
     { category: "Data Science & AI", items: ["Pandas", "NumPy", "OpenCV", "Scikit-Learn", "Matplotlib", "Seaborn", "Gemini API", "OpenAI Whisper", "Claude AI", "Claude Vision", "Ollama", "GPT-6 Astra"] },
     { category: "BIM & Design Automation", items: ["Autodesk Revit", "AutoCAD", "Dynamo", "Python Scripting", "Building Information Modeling (BIM)", "Architectural Documentation Workflows", "Revitpy", "Blender"] },
     { category: "Reporting & Automation", items: ["OpenPyXL", "ReportLab", "Excel Automation", "PDF Generation", "QR & Barcode Generation"] },
     { category: "Tools & Platforms", items: ["Git", "GitHub", "Docker", "VS Code", "Power BI", "Google Apps Script"] },
-    { category: "Core Concepts", items: ["Data Structures", "OOP", "DBMS", "Computer Networks", "Business Process Automation"] }
+    { category: "Core Concepts", items: ["Data Structures", "OOP", "DBMS", "Computer Networks", "Business Process Automation"] },
+    { category: "Soft Skills", items: ["Problem Solving", "Communication", "Team Collaboration", "Adaptability", "Time Management", "Analytical Thinking"] }
   ],
   experience: [
     {
@@ -56,7 +57,7 @@ const PORTFOLIO_DATA = {
       location: "Ahmedabad",
       points: [
         "Developed and implemented AI-powered business automation solutions to streamline HR, payroll, and operational workflows.",
-        "Built an AI-driven review aggregation and reputation management platform for multi-location restaurant brands, automating sentiment tracking and response workflows.",
+        "Built AI-driven review aggregation and reputation management platform for multi-location restaurant brands, automating sentiment tracking and response workflows.",
         "Customized and maintained ERPNext-based ERP and HRMS systems, improving employee management and business processes.",
         "Designed and deployed full-stack web applications and business websites using React, FastAPI, and Django.",
         "Automated payroll processing, salary slip generation, attendance tracking, and employee record management.",
@@ -76,7 +77,8 @@ const PORTFOLIO_DATA = {
         "Completed structured training in Python, Django, REST APIs, database integration, and full-stack web application development.",
         "Developed web applications using the Django framework integrated with relational databases.",
         "Worked on backend logic implementation, debugging, authentication, and application deployment concepts.",
-        "Gained professional experience in real-world software development workflows, version control (Git/GitHub), and collaborative project practices."
+        "Gained professional experience in real-world software development workflows, version control (Git/GitHub), and collaborative project practices.",
+        "Participated in hands-on professional assignments bridging academic learning with industry-level development practices."
       ],
       skillsUsed: ["Python", "Django", "REST APIs", "Databases", "Git", "GitHub"]
     }
@@ -85,69 +87,69 @@ const PORTFOLIO_DATA = {
     {
       name: "Eye Site — AI Construction Site Monitoring",
       tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Framer Motion", "Python", "FFmpeg", "SQLite", "Claude Vision"],
-      description: "Multi-camera AI construction-site monitoring dashboard with a real capture → analyse → store → present pipeline — simulated or RTSP feeds ingested via Python/FFmpeg, Claude Vision reporting on worker activity and safety hazards, cross-camera activity feed, day-by-day clip browser and an animated Plan vs Actual Gantt schedule. Runs fully local with a mock-analysis fallback.",
+      description: "Multi-camera AI construction-site monitor that ingests clips with Python/FFmpeg, analyses frames with Claude Vision for worker activity and safety hazards, and presents a live camera grid, clip archive and Plan vs Actual Gantt. Runs locally with a mock fallback so the full workflow works without a camera or API key.",
       github: "https://github.com/Sushmitagupta1/Eye-Site-AI-Construction-Site-Monitoring"
     },
     {
       name: "Nyayadoot — AI Gujarati Legal Translation & Verification Platform",
       tech: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Ollama", "PDF/DOCX", "Vitest"],
-      description: "Legal translation pipeline for court orders, judgments and notices that treats translation as something to be checked, not merely generated — 1:1 segment alignment, datum preservation (amounts, dates, section references, party names), legal terminology control, deterministic checks plus a semantic judge pass, and a fidelity report before human certification. Runs fully on-premise with Ollama.",
+      description: "Gujarati-to-English legal translation platform built on the idea that a fluent document is not a correct one. It enforces 1:1 segment alignment, preserves amounts, dates, section references and party names, applies glossary-driven terminology checks, then adds a semantic judge pass and an exportable fidelity report for human certification — fully on-premise with Ollama.",
       github: "https://github.com/Sushmitagupta1/Ai-verified-legal-translator"
     },
     {
       name: "Global Healthspace Studio — Healthcare Architecture Website",
       tech: ["HTML5", "CSS3", "Vanilla JavaScript", "SEO", "Responsive Design"],
-      description: "Multi-page marketing website for a healthcare architecture, planning and engineering coordination practice — services, approach, team and projects pages with shared design system, scroll-reveal motion, structured SEO metadata, social cards and deployment configs. Hand-built with no framework or build step.",
+      description: "Designed and shipped the live marketing website for Global Healthspace Studio, a healthcare architecture and planning practice. Multi-page responsive build with a shared design system, scroll-reveal motion, SEO/Open Graph metadata, structured data and an accessible enquiry form; hand-built HTML, CSS and JavaScript with no framework or build step.",
       github: "https://github.com/Sushmitagupta1/global-healthspace-website-",
       live: "https://globalhealthspaces.com/"
     },
     {
       name: "AI Engineering OS — Autonomous AI Software-Engineering Agent",
-      tech: ["Python 3.11+", "MCP", "tree-sitter", "SQLite", "Docker", "pytest", "opencode CLI"],
-      description: "Autonomous AI software-engineering agent built as 3 MCP servers (freeworker, repoindex, toolbox) that plans, codes, debugs, tests, self-reviews and learns — with a tiered cost policy (free Zen models for bulk work, LLM judgment for architecture/security), sandboxed test-fix loop, review-before-apply with rollback, durable memory and an eval suite with metrics.",
+      tech: ["Python 3.11+", "MCP (Model Context Protocol)", "tree-sitter", "SQLite", "Docker", "pytest", "opencode CLI"],
+      description: "Autonomous AI software-engineering agent built as three MCP servers (freeworker, repoindex, toolbox) that plans tasks, writes and debugs code, runs tests in a sandbox, reviews its own diff and learns from each run. Uses a tiered cost policy, review-before-apply with rollback, durable memory and an eval suite with metrics.",
       github: "https://github.com/Sushmitagupta1/ai-engineering-os"
     },
     {
       name: "AI Skincare WhatsApp Assistant — AI-Powered Customer Support & Sales Bot",
-      tech: ["Python", "FastAPI", "Node.js", "TypeScript", "Baileys", "Docker", "REST APIs"],
-      description: "AI-powered WhatsApp skincare assistant for skin analysis, personalized product recommendations, FAQs and automated ordering — with customer profiling, product matching, order workflow, human handoff and Docker deployment.",
+      tech: ["Python", "FastAPI", "Node.js", "TypeScript", "Baileys", "Docker", "REST APIs", "CSV", "pytest"],
+      description: "AI-powered WhatsApp skincare assistant that analyses skin type and concerns, recommends products, answers FAQs and handles ordering, with customer profiling, human handoff and Docker deployment.",
       github: "https://github.com/Sushmitagupta1/ai-skincare-whatsapp-assistant-bot"
     },
     {
       name: "Revly — AI-Powered Review & Reputation Management Platform",
       tech: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "FastAPI", "SQLAlchemy", "PostgreSQL", "Docker"],
-      description: "Full-stack SaaS dashboard aggregating reviews from Google Business, Zomato, Swiggy, Reelo, Magicpin and TripAdvisor for multi-location restaurant brands — sentiment trends, NPS gauges, ratings distribution, location leaderboards, AI reply generation and an 'Ask Revly' chat assistant. Deployed as an installable PWA via Docker Compose on Oracle Cloud.",
+      description: "Full-stack SaaS dashboard that unifies reviews from Google Business, Zomato, Swiggy, Reelo, Magicpin and TripAdvisor for multi-location restaurant brands, with sentiment trends, NPS gauges, ratings distribution, location leaderboards, AI reply generation and an Ask Revly assistant.",
       github: "https://github.com/Sushmitagupta1/Revly-an-social-media-review-and-reputation-managament-app"
     },
     {
       name: "Shagun Catering ERP / CRM",
       tech: ["React 19", "TypeScript", "FastAPI", "PostgreSQL 16", "Docker", "Google Gemini 2.0"],
-      description: "Role-based catering ERP managing the complete event lifecycle across 7 role-specific dashboards (Admin, Sales, Menu Planner, Presentation, Operations, Kitchen, Warehouse), with Gemini-powered AI tools and secure JWT auth backed by a 27-endpoint REST API.",
+      description: "Role-based catering ERP covering the full event lifecycle across 7 dashboards — Admin, Sales, Menu Planner, Presentation, Operations, Kitchen and Warehouse — with Gemini-powered menu generation, cost estimation and natural-language reports behind a 27-endpoint JWT-secured API.",
       github: "https://github.com/Sushmitagupta1/Shagun-CRM-ERP"
     },
     {
       name: "Shagun Catering Website",
       tech: ["HTML5", "CSS3", "Vanilla JavaScript"],
-      description: "Fully responsive catering website with hero slideshow, cuisine and service grids, filterable gallery, contact & WhatsApp integration and floating CTAs.",
+      description: "Fully responsive catering website with hero slideshow, cuisine and service grids, filterable gallery, contact and WhatsApp integration, floating CTAs and mobile-first navigation.",
       github: "https://github.com/Sushmitagupta1/Shagun-Catering-Website-",
       live: "https://shaguncatering.com/"
     },
     {
       name: "FMS — Facility Management System",
-      tech: ["Google Apps Script", "Google Sheets", "HTML", "CSS", "JavaScript"],
-      description: "Web app on Google Apps Script with a Sheets backend — role-based Admin/Employee portals, recurring daily/weekly/monthly task assignment, real-time status tracking with audit logs.",
+      tech: ["Google Apps Script", "Google Sheets", "HTML/CSS/JavaScript"],
+      description: "Google Apps Script web app on a Sheets backend with Admin/Employee portals, recurring daily, weekly and monthly task assignment, real-time status tracking and audit logs.",
       github: "https://github.com/Sushmitagupta1/fms-system-"
     },
     {
       name: "Automated Meeting Management System",
       tech: ["React 18", "Bootstrap 5", "FastAPI", "SQLite", "OpenAI Whisper", "Google Gemini"],
-      description: "Meeting automation platform for recording upload, speech-to-text transcription, AI summarization and action-item extraction with PDF/Excel export and calendar view.",
+      description: "Meeting automation platform for recording upload, Whisper transcription, Gemini summaries and action-item extraction, with attendee tracking, PDF/Excel export, calendar view and Google/WhatsApp integrations.",
       github: "https://github.com/Sushmitagupta1/automated-meeting-management-system"
     },
     {
       name: "HRMS Salary Slip Automation",
       tech: ["Python", "Flask", "Node.js (OpenWA)", "SMTP"],
-      description: "Automated monthly salary-slip distribution via WhatsApp and Email by matching Excel employee data with PDF slips — Flask dashboard, dry-run mode, retries and delivery summaries.",
+      description: "Automated monthly salary-slip delivery over WhatsApp and email by matching Excel employee data with PDF slips, with a Flask dashboard, dry-run mode, retries, delivery summaries and bulk or selected-recipient sending.",
       github: "https://github.com/Sushmitagupta1/HRMS"
     }
   ],
@@ -155,111 +157,111 @@ const PORTFOLIO_DATA = {
     {
       name: "Eye Site — AI Construction Site Monitoring",
       tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Framer Motion", "Python", "FFmpeg", "SQLite", "Claude Vision"],
-      description: "AI construction-site monitoring dashboard with multi-camera clip ingestion, Claude Vision activity and safety-hazard reports, a cross-camera analysis feed and a Plan vs Actual Gantt schedule — fully local with mock-analysis fallback.",
+      description: "Multi-camera AI construction-site monitor that ingests clips with Python/FFmpeg, analyses frames with Claude Vision for worker activity and safety hazards, and presents a live camera grid, clip archive and Plan vs Actual Gantt. Runs locally with a mock fallback so the full workflow works without a camera or API key.",
       github: "https://github.com/Sushmitagupta1/Eye-Site-AI-Construction-Site-Monitoring"
     },
     {
       name: "Nyayadoot — AI Gujarati Legal Translation & Verification Platform",
       tech: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Ollama", "PDF/DOCX", "Vitest"],
-      description: "Gujarati-to-English legal translation platform with verified 1:1 segment alignment, datum preservation, glossary-driven terminology control, deterministic checks, a semantic judge pass and an exportable fidelity report — fully local via Ollama.",
+      description: "Gujarati-to-English legal translation platform built on the idea that a fluent document is not a correct one. It enforces 1:1 segment alignment, preserves amounts, dates, section references and party names, applies glossary-driven terminology checks, then adds a semantic judge pass and an exportable fidelity report for human certification — fully on-premise with Ollama.",
       github: "https://github.com/Sushmitagupta1/Ai-verified-legal-translator"
     },
     {
       name: "Global Healthspace Studio — Healthcare Architecture Website",
       tech: ["HTML5", "CSS3", "Vanilla JavaScript", "SEO", "Responsive Design"],
-      description: "Multi-page marketing website for a healthcare architecture and planning practice with services, approach, team and projects pages, shared design system, scroll-reveal motion and full SEO metadata.",
+      description: "Designed and shipped the live marketing website for Global Healthspace Studio, a healthcare architecture and planning practice. Multi-page responsive build with a shared design system, scroll-reveal motion, SEO/Open Graph metadata, structured data and an accessible enquiry form; hand-built HTML, CSS and JavaScript with no framework or build step.",
       github: "https://github.com/Sushmitagupta1/global-healthspace-website-",
       live: "https://globalhealthspaces.com/"
     },
     {
       name: "AI Engineering OS — Autonomous AI Software-Engineering Agent",
-      tech: ["Python 3.11+", "MCP", "tree-sitter", "SQLite", "Docker", "pytest", "opencode CLI"],
-      description: "Autonomous AI software-engineering agent built as 3 MCP servers (freeworker, repoindex, toolbox) that plans, codes, debugs, tests, self-reviews and learns, with a tiered cost policy, sandboxed test-fix loop, review-before-apply, durable memory and an eval suite with metrics.",
+      tech: ["Python 3.11+", "MCP (Model Context Protocol)", "tree-sitter", "SQLite", "Docker", "pytest", "opencode CLI"],
+      description: "Autonomous AI software-engineering agent built as three MCP servers (freeworker, repoindex, toolbox) that plans tasks, writes and debugs code, runs tests in a sandbox, reviews its own diff and learns from each run. Uses a tiered cost policy, review-before-apply with rollback, durable memory and an eval suite with metrics.",
       github: "https://github.com/Sushmitagupta1/ai-engineering-os"
     },
     {
       name: "AI Skincare WhatsApp Assistant — AI-Powered Customer Support & Sales Bot",
-      tech: ["Python", "FastAPI", "Node.js", "TypeScript", "Baileys", "Docker", "REST APIs"],
-      description: "AI-powered WhatsApp skincare assistant for skin analysis, personalized product recommendations, FAQs and automated ordering — with customer profiling, product matching, order workflow, human handoff and Docker deployment.",
+      tech: ["Python", "FastAPI", "Node.js", "TypeScript", "Baileys", "Docker", "REST APIs", "CSV", "pytest"],
+      description: "AI-powered WhatsApp skincare assistant that analyses skin type and concerns, recommends products, answers FAQs and handles ordering, with customer profiling, human handoff and Docker deployment.",
       github: "https://github.com/Sushmitagupta1/ai-skincare-whatsapp-assistant-bot"
     },
     {
       name: "FEFO Smart Inventory & Expiry Management",
       tech: ["Node.js", "Express", "MongoDB", "React 18", "Vite", "Tailwind CSS"],
-      description: "First-Expired-First-Out inventory system with expiry-dated lots, automatic oldest-expiry-first allocation, Code-128 barcode validation, auto-quarantine, expiry monitoring and real-time dashboards.",
+      description: "First-Expired-First-Out inventory system with expiry-dated lots, automatic oldest-first allocation, Code-128 barcode validation, auto-quarantine, expiry monitoring and real-time stock dashboards.",
       github: "https://github.com/Sushmitagupta1/fefo-inventory-system-"
     },
     {
       name: "Revly — AI-Powered Review & Reputation Management Platform",
       tech: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "FastAPI", "SQLAlchemy", "PostgreSQL", "Docker"],
-      description: "AI-powered reputation management platform aggregating reviews from Google, Zomato, Swiggy, Reelo, Magicpin and TripAdvisor with sentiment trends, NPS gauges and AI reply generation.",
+      description: "Full-stack SaaS dashboard that unifies reviews from Google Business, Zomato, Swiggy, Reelo, Magicpin and TripAdvisor for multi-location restaurant brands, with sentiment trends, NPS gauges, ratings distribution, location leaderboards, AI reply generation and an Ask Revly assistant.",
       github: "https://github.com/Sushmitagupta1/Revly-an-social-media-review-and-reputation-managament-app"
     },
     {
       name: "Shagun Catering ERP / CRM",
       tech: ["React 19", "TypeScript", "FastAPI", "PostgreSQL 16", "Docker", "Google Gemini 2.0"],
-      description: "Role-based catering ERP managing the event lifecycle across 7 dashboards with Gemini-powered AI tools (menu generation, cost estimation, natural-language reports).",
+      description: "Role-based catering ERP covering the full event lifecycle across 7 dashboards — Admin, Sales, Menu Planner, Presentation, Operations, Kitchen and Warehouse — with Gemini-powered menu generation, cost estimation and natural-language reports behind a 27-endpoint JWT-secured API.",
       github: "https://github.com/Sushmitagupta1/Shagun-CRM-ERP"
     },
     {
       name: "FMS — Facility Management System",
-      tech: ["Google Apps Script", "Google Sheets", "HTML", "CSS", "JavaScript"],
-      description: "Web app on Google Apps Script with a Sheets backend — role-based Admin/Employee portals, recurring daily/weekly/monthly task assignment, real-time status tracking with audit logs.",
+      tech: ["Google Apps Script", "Google Sheets", "HTML/CSS/JavaScript"],
+      description: "Google Apps Script web app on a Sheets backend with Admin/Employee portals, recurring daily, weekly and monthly task assignment, real-time status tracking and audit logs.",
       github: "https://github.com/Sushmitagupta1/fms-system-"
     },
     {
       name: "Auto Google Business Profile Poster",
       tech: ["FastAPI", "SQLAlchemy", "APScheduler", "Pillow", "Jinja2", "Google OAuth 2.0", "Docker"],
-      description: "Automated scheduled posting to Google Business Profiles with cross-posting to Facebook and Instagram, programmatic image generation and review reply drafting.",
+      description: "Automated posting to Google Business Profiles with Facebook/Instagram cross-posting, programmatic promotional images, Jinja2 templates, review reply drafting and Docker deployment.",
       github: "https://github.com/Sushmitagupta1/Auto-Google-Business-Profile-social-media-post-creations-"
     },
     {
       name: "Shagun Catering Website",
       tech: ["HTML5", "CSS3", "Vanilla JavaScript"],
-      description: "Fully responsive catering website with hero slideshow, cuisine and service grids, filterable gallery, contact & WhatsApp integration and floating CTAs.",
+      description: "Fully responsive catering website with hero slideshow, cuisine and service grids, filterable gallery, contact and WhatsApp integration, floating CTAs and mobile-first navigation.",
       github: "https://github.com/Sushmitagupta1/Shagun-Catering-Website-",
       live: "https://shaguncatering.com/"
     },
     {
       name: "HRMS Salary Slip Automation",
       tech: ["Python", "Flask", "Node.js (OpenWA)", "SMTP"],
-      description: "Automated monthly salary-slip distribution via WhatsApp and Email by matching Excel data with PDF slips, with a Flask dashboard and delivery summaries.",
+      description: "Automated monthly salary-slip delivery over WhatsApp and email by matching Excel employee data with PDF slips, with a Flask dashboard, dry-run mode, retries, delivery summaries and bulk or selected-recipient sending.",
       github: "https://github.com/Sushmitagupta1/HRMS"
     },
     {
       name: "Automated Meeting Management System",
       tech: ["React 18", "Bootstrap 5", "FastAPI", "SQLite", "OpenAI Whisper", "Google Gemini"],
-      description: "Meeting automation platform for recording upload, speech-to-text transcription, AI summarization and action-item extraction with PDF/Excel export and calendar view.",
+      description: "Meeting automation platform for recording upload, Whisper transcription, Gemini summaries and action-item extraction, with attendee tracking, PDF/Excel export, calendar view and Google/WhatsApp integrations.",
       github: "https://github.com/Sushmitagupta1/automated-meeting-management-system"
     },
     {
       name: "Payroll Generator Automation Tool",
       tech: ["Python", "OpenPyXL", "Excel Automation"],
-      description: "Outlet-wise, month-wise payroll with formula-driven salary calculations, yearly consolidated summaries and a reusable employee data generator.",
+      description: "Outlet-wise, month-wise payroll automation with formula-driven salary calculations, attendance and overtime inputs, deductions and yearly consolidated summaries.",
       github: "https://github.com/Sushmitagupta1/payroll-generator-"
     },
     {
       name: "ERPNext Inventory & Distribution System",
       tech: ["ERPNext", "Frappe Framework", "Python", "JavaScript (frappe-ui)", "MariaDB"],
-      description: "Custom ERPNext fork for multi-outlet distribution with Source/Outlet Order doctypes, Delivery Note challan lifecycle, item-level wastage tracking and vehicle/driver tracking.",
+      description: "Customized ERPNext fork for multi-outlet distribution with Source/Outlet Order doctypes, Delivery Note challan lifecycle, item-level wastage tracking and vehicle/driver tracking.",
       github: "https://github.com/Sushmitagupta1/ERPNEXT-inventory-and-distribution"
     },
     {
       name: "Enterprise Inventory Management System",
       tech: ["Django 5", "Django REST Framework", "React 18", "TypeScript", "PostgreSQL", "SimpleJWT"],
-      description: "Full-stack inventory platform with multi-warehouse stock, purchase/sales orders, barcode/QR generation and low-stock alerts.",
+      description: "Full-stack inventory platform with multi-warehouse stock, purchase and sales orders, Code-128/QR generation, low-stock alerts, JWT auth and PDF/Excel reporting.",
       github: "https://github.com/Sushmitagupta1/Inventory-management-system"
     },
     {
       name: "Facial Recognition Attendance System",
       tech: ["Python", "OpenCV", "NumPy", "Pandas", "Scikit-learn"],
-      description: "Face-recognition attendance system using live webcam capture and K-Nearest Neighbors, applying a full ML pipeline including cleaning, feature engineering and Z-score standardization.",
+      description: "Face-recognition attendance system using live webcam capture and K-Nearest Neighbors, with a full ML pipeline — cleaning, feature engineering, Z-score scaling and attendance logging.",
       github: "https://github.com/Sushmitagupta1/Facial-Recognition-Attendance-System-ph"
     },
     {
       name: "Library Management System",
       tech: ["Django 5", "Tailwind CSS", "HTMX", "Alpine.js", "Celery", "Redis"],
-      description: "Production-grade library system with role-based access, circulation, holds queue, automatic fine calculation, ISBN import via Google Books API and a patron self-service portal.",
+      description: "Production-grade library system with role-based access, circulation, holds queue, automatic fines, ISBN import via Google Books API and a patron self-service portal.",
       github: "https://github.com/Sushmitagupta1/Library-management-system"
     }
   ],
