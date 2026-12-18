@@ -85,30 +85,10 @@ const PORTFOLIO_DATA = {
   ],
   featuredProjects: [
       {
-        name: "Global Healthspace Studio — Healthcare Architecture Website",
-        tech: ["HTML5", "CSS3", "Vanilla JavaScript", "SEO", "Responsive Design"],
-        description: "Designed and shipped the live marketing website for Global Healthspace Studio, a healthcare architecture and planning practice. Multi-page responsive build with a shared design system, scroll-reveal motion, SEO/Open Graph metadata, structured data and an accessible enquiry form; hand-built HTML, CSS and JavaScript with no framework or build step.",
-        github: "https://github.com/Sushmitagupta1/global-healthspace-website-",
-        live: "https://globalhealthspaces.com/"
-      },
-      {
-        name: "Shagun Catering Website",
-        tech: ["HTML5", "CSS3", "Vanilla JavaScript"],
-        description: "Fully responsive catering website with hero slideshow, cuisine and service grids, filterable gallery, contact and WhatsApp integration, floating CTAs and mobile-first navigation.",
-        github: "https://github.com/Sushmitagupta1/Shagun-Catering-Website-",
-        live: "https://shaguncatering.com/"
-      },
-      {
-        name: "Revly — AI-Powered Review & Reputation Management Platform",
-        tech: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "FastAPI", "SQLAlchemy", "PostgreSQL", "Docker"],
-        description: "Full-stack SaaS dashboard that unifies reviews from Google Business, Zomato, Swiggy, Reelo, Magicpin and TripAdvisor for multi-location restaurant brands, with sentiment trends, NPS gauges, ratings distribution, location leaderboards, AI reply generation and an Ask Revly assistant.",
-        github: "https://github.com/Sushmitagupta1/Revly-an-social-media-review-and-reputation-managament-app"
-      },
-      {
-        name: "Shagun Catering ERP / CRM",
-        tech: ["React 19", "TypeScript", "FastAPI", "PostgreSQL 16", "Docker", "Google Gemini 2.0"],
-        description: "Role-based catering ERP covering the full event lifecycle across 7 dashboards — Admin, Sales, Menu Planner, Presentation, Operations, Kitchen and Warehouse — with Gemini-powered menu generation, cost estimation and natural-language reports behind a 27-endpoint JWT-secured API.",
-        github: "https://github.com/Sushmitagupta1/Shagun-CRM-ERP"
+        name: "NOVA - Architecture Multi-Agent Workforce",
+        tech: ["Python", "SQLite", "Ollama", "Multi-Agent Orchestration", "Workflow Automation", "Dashboard"],
+        description: "Local-first multi-agent AI platform for architecture firms that turns client requests into structured, reviewable deliverables through 6 specialized agents (Studio Manager, Brief & Program, Research, Design, Documentation/BIM and QA). Includes dependency-based workflow orchestration, human-in-the-loop approvals, SQLite tracking, report uploads and a live dashboard with per-agent views.",
+        github: "https://github.com/Sushmitagupta1/NOVA-Architecture-Multi-Agent-Workforce"
       },
       {
         name: "Eye Site — AI Construction Site Monitoring",
@@ -123,10 +103,36 @@ const PORTFOLIO_DATA = {
         github: "https://github.com/Sushmitagupta1/Ai-verified-legal-translator"
       },
       {
+        name: "Global Healthspace Studio — Healthcare Architecture Website",
+        tech: ["HTML5", "CSS3", "Vanilla JavaScript", "SEO", "Responsive Design"],
+        description: "Designed and shipped the live marketing website for Global Healthspace Studio, a healthcare architecture and planning practice. Multi-page responsive build with a shared design system, scroll-reveal motion, SEO/Open Graph metadata, structured data and an accessible enquiry form; hand-built HTML, CSS and JavaScript with no framework or build step.",
+        github: "https://github.com/Sushmitagupta1/global-healthspace-website-",
+        live: "https://globalhealthspaces.com/"
+      },
+      {
         name: "AI Skincare WhatsApp Assistant — AI-Powered Customer Support & Sales Bot",
         tech: ["Python", "FastAPI", "Node.js", "TypeScript", "Baileys", "Docker", "REST APIs", "CSV", "pytest"],
         description: "AI-powered WhatsApp skincare assistant that analyses skin type and concerns, recommends products, answers FAQs and handles ordering, with customer profiling, human handoff and Docker deployment.",
         github: "https://github.com/Sushmitagupta1/ai-skincare-whatsapp-assistant-bot"
+      },
+      {
+        name: "Revly — AI-Powered Review & Reputation Management Platform",
+        tech: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "FastAPI", "SQLAlchemy", "PostgreSQL", "Docker"],
+        description: "Full-stack SaaS dashboard that unifies reviews from Google Business, Zomato, Swiggy, Reelo, Magicpin and TripAdvisor for multi-location restaurant brands, with sentiment trends, NPS gauges, ratings distribution, location leaderboards, AI reply generation and an Ask Revly assistant.",
+        github: "https://github.com/Sushmitagupta1/Revly-an-social-media-review-and-reputation-managament-app"
+      },
+      {
+        name: "Shagun Catering ERP / CRM",
+        tech: ["React 19", "TypeScript", "FastAPI", "PostgreSQL 16", "Docker", "Google Gemini 2.0"],
+        description: "Role-based catering ERP covering the full event lifecycle across 7 dashboards — Admin, Sales, Menu Planner, Presentation, Operations, Kitchen and Warehouse — with Gemini-powered menu generation, cost estimation and natural-language reports behind a 27-endpoint JWT-secured API.",
+        github: "https://github.com/Sushmitagupta1/Shagun-CRM-ERP"
+      },
+      {
+        name: "Shagun Catering Website",
+        tech: ["HTML5", "CSS3", "Vanilla JavaScript"],
+        description: "Fully responsive catering website with hero slideshow, cuisine and service grids, filterable gallery, contact and WhatsApp integration, floating CTAs and mobile-first navigation.",
+        github: "https://github.com/Sushmitagupta1/Shagun-Catering-Website-",
+        live: "https://shaguncatering.com/"
       },
       {
         name: "Automated Meeting Management System",
@@ -136,12 +142,6 @@ const PORTFOLIO_DATA = {
       }
   ],
   projects: [
-      {
-        name: "NOVA - Architecture Multi-Agent Workforce",
-        tech: ["Python", "SQLite", "Ollama", "Multi-Agent Orchestration", "Workflow Automation", "Dashboard"],
-        description: "Local-first multi-agent AI platform for architecture firms that turns client requests into structured, reviewable deliverables through 6 specialized agents (Studio Manager, Brief & Program, Research, Design, Documentation/BIM and QA). Includes dependency-based workflow orchestration, human-in-the-loop approvals, SQLite tracking, report uploads and a live dashboard with per-agent views.",
-        github: "https://github.com/Sushmitagupta1/NOVA-Architecture-Multi-Agent-Workforce"
-      },
       {
         name: "AI Engineering OS — Autonomous AI Software-Engineering Agent",
         tech: ["Python 3.11+", "MCP (Model Context Protocol)", "tree-sitter", "SQLite", "Docker", "pytest", "opencode CLI"],
