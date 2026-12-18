@@ -9,7 +9,7 @@ const PORTFOLIO_DATA = {
     phone: "+91 7003033902",
     github: "https://github.com/Sushmitagupta1",
     linkedin: "https://www.linkedin.com/in/susmita-gupta-07b693249",
-    photo: "photo.jpeg",
+    photo: "photo.jpeg?v=20261218",
     photoFallback: "https://avatars.githubusercontent.com/u/178362519?v=4"
   },
   stats: [
