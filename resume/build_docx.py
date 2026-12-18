@@ -334,7 +334,7 @@ def build():
             elif child.tag == "ul":
                 for li in child.find_all("li"):
                     if heading == "PROJECTS":
-                        bullet(doc, li, name=CAMBRIA, size=10.2, line=13.4,
+                        bullet(doc, li, name=ARIAL, size=10, line=13.5,
                                space_after=0.6)
                     else:
                         bullet(doc, li, name=ARIAL, size=10, line=13.5,
@@ -367,7 +367,7 @@ def build():
                            italic=True)
                 for ul in child.find_all("ul"):
                     for li in ul.find_all("li"):
-                        bullet(doc, li, name=CAMBRIA, size=10.2, line=13.4,
+                        bullet(doc, li, name=ARIAL, size=10, line=13.5,
                                space_after=5)
 
             elif child.tag == "div" and "compact" in child.cls:
