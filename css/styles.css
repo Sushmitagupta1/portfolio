@@ -104,12 +104,13 @@ button { font: inherit; cursor: pointer; background: none; border: none; color: 
 .hero-meta a:hover { color: var(--accent); }
 .hero-photo-wrap { justify-self: center; position: relative; }
 .hero-photo {
-  width: 320px; height: 320px; border-radius: 28px;
-  object-fit: cover; border: 2px solid var(--border);
+  width: 320px; height: auto; border-radius: 28px;
+  object-fit: contain; border: 2px solid var(--border);
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
   position: relative; z-index: 1;
   background: var(--surface-2);
   transition: border-color 0.4s;
+  display: block;
 }
 .hero-photo:hover { border-color: rgba(139, 92, 246, 0.6); }
 .hero-photo-wrap::after {
@@ -270,7 +271,7 @@ button { font: inherit; cursor: pointer; background: none; border: none; color: 
   .hero .tagline { margin-inline: auto; }
   .hero-actions, .hero-meta { justify-content: center; }
   .hero-photo-wrap { order: -1; }
-  .hero-photo { width: 280px; height: 280px; }
+  .hero-photo { width: 280px; height: auto; }
   .nav-toggle { display: flex; }
   .nav-links {
     position: fixed; top: var(--nav-h); right: 0; left: 0;
