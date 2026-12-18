@@ -15,7 +15,7 @@ const PORTFOLIO_DATA = {
   stats: [
     { label: "Years Experience", value: "1+" },
     { label: "Projects Built", value: "19" },
-    { label: "Technologies", value: "35+" }
+    { label: "Technologies", value: "40+" }
   ],
   about: [
     "AI Engineer and Full Stack Developer with hands-on experience in AI-powered business automation, ERP/HRMS solutions, payroll systems, inventory management, computer vision, and full-stack web development.",
