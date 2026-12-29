@@ -14,7 +14,7 @@ const PORTFOLIO_DATA = {
   },
   stats: [
     { label: "Years Experience", value: "1+" },
-    { label: "Projects Built", value: "19" },
+    { label: "Projects Built", value: "20" },
     { label: "Technologies", value: "40+" }
   ],
   about: [
@@ -84,6 +84,12 @@ const PORTFOLIO_DATA = {
     }
   ],
   featuredProjects: [
+      {
+        name: "AI-Powered Tender Intelligence System",
+        tech: ["Python", "FastAPI", "LangGraph", "PostgreSQL/pgvector", "Redis", "Ollama", "Next.js", "RAG"],
+        description: "AI tender intelligence platform that analyses RFPs and BOQs to extract eligibility, deadlines and EMD, matches company credentials, and builds compliance matrices. Supports grounded Q&A with clause-level citations using hybrid search and reranking, with role-based access and human approvals for tender decisions.",
+        github: "https://github.com/Sushmitagupta1/AI-Powered-Tender-Intelligence-System"
+      },
       {
         name: "NOVA - Architecture Multi-Agent Workforce",
         tech: ["Python", "SQLite", "Ollama", "Multi-Agent Orchestration", "Workflow Automation", "Dashboard"],
