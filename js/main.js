@@ -169,7 +169,7 @@
   }
 
   function setupCV() {
-    const path = "Resume.pdf?v=20261218b";
+    const path = "Resume.pdf?v=20261230";
     document.querySelectorAll("#download-cv, #contact-cv").forEach(function (a) {
       a.href = path;
     });
